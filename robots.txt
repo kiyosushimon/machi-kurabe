@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://machikurabe.net/sitemap.xml
