@@ -138,7 +138,7 @@ button.danger { border-color: #b03a3a; color: #b03a3a; background: var(--card); 
   margin: 12px 0 20px;
 }
 table { border-collapse: collapse; width: 100%; line-height: 1.5; }
-th, td { padding: 12px 12px; text-align: right; font-size: 0.98rem; border-bottom: 2px solid #eee5c8; }
+th, td { padding: 8px 10px; text-align: right; font-size: 0.98rem; border-bottom: 2px solid #eee5c8; }
 th { text-align: center; font-weight: 800; }
 td:first-child, th:first-child { text-align: center; }
 tbody tr { cursor: pointer; }
@@ -642,3 +642,13 @@ body > .x-banner { max-width: 848px; margin-left: auto; margin-right: auto; widt
 .x-banner .xb-title { display: block; margin-top: 10px; font-size: 1.18rem; font-weight: 800; line-height: 1.5; }
 .x-banner .xb-desc { display: block; margin-top: 4px; font-size: .92rem; line-height: 1.7; }
 .x-banner .xb-go { display: block; margin-top: 10px; font-weight: 800; color: #bf360c; }
+
+/* ランキング表（まちくらべ専用・スマホで画面幅に収める） */
+.rank-table td:nth-child(2), .rank-table th:nth-child(2) { text-align: left; }
+@media (max-width: 640px) {
+  .table-wrap table.rank-table { min-width: 0; width: 100%; }
+  .rank-table td { white-space: normal; }
+  .rank-table td:first-child, .rank-table th:first-child { width: 3.4em; white-space: nowrap; }
+  .rank-table td:nth-child(3) { white-space: nowrap; }
+  .rank-table.total-table th:nth-child(n+4), .rank-table.total-table td:nth-child(n+4) { display: none; }
+}
